@@ -86,11 +86,11 @@ export default function Home() {
           <div className="orbit orbit-two" />
           <div className="orbit orbit-three" />
           <div className="core"><span>K</span></div>
-          <span className="visual-coordinate coordinate-top">21°08&apos; N<br />72°47&apos; E</span>
+          <span className="visual-coordinate coordinate-top">CURIOUS BY DESIGN<br />BUILT TO EXPLORE</span>
           <span className="visual-coordinate coordinate-bottom">IDEAS IN ORBIT<br />BUILDING IN PROGRESS</span>
           <span className="orbit-point" />
         </div>
-        <div className="hero-footnote"><span>BASED IN INDIA</span><span>SCROLL TO EXPLORE <span className="scroll-line" /></span></div>
+        <div className="hero-footnote"><span>ENGINEERING × AI</span><span>SCROLL TO EXPLORE <span className="scroll-line" /></span></div>
       </section>
 
       <section className="intro-strip" aria-label="Introduction">
