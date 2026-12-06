@@ -1,42 +1,87 @@
+import InteractiveHero from "@/components/hero/InteractiveHero";
+import JourneyTimeline from "@/components/journey/JourneyTimeline";
 const projects = [
   {
     number: "01",
-    title: "Your next standout project",
-    category: "AI / MACHINE LEARNING",
-    description:
-      "Replace this starter card with a project you have built. Share the problem, your approach, and the result in a couple of clear sentences.",
+    title: "Mini Job Search",
+    category: "FASTAPI · SEMANTIC SEARCH",
+    period: "NOV 2026",
+    description: "Built and deployed a FastAPI service that embeds 120 synthetic job listings and ranks matches by cosine similarity. Added SQLite storage, an evaluation script, pytest coverage, and Docker packaging.",
+    imageUrl: "/projects/mini-job-search.svg",
+    demoUrl: "https://mini-job-search.onrender.com/docs",
+    repoUrl: "https://github.com/kuwarvishwajeetsingh-dev/mini-job-search",
     className: "project-art project-art--orbit",
     mark: "01",
   },
   {
     number: "02",
-    title: "A useful thing, made well",
-    category: "WEB DEVELOPMENT",
-    description:
-      "Show how you turn an idea into a polished product. Add the stack, a live demo, and a repository link when you are ready.",
+    title: "PoshanFlow",
+    category: "SIH FINALIST · AGRICULTURE",
+    period: "JUN 2026 — NOW",
+    description: "As Team Leader, designed the system architecture and UI for a farm-sourcing and food-supply platform. Integrating AI data-entry automation and an email API for notifications.",
+    imageUrl: "/projects/poshanflow.svg",
+    demoUrl: "https://poshan.ai.kuwars.tech/",
+    repoUrl: "",
     className: "project-art project-art--grid",
     mark: "02",
   },
   {
     number: "03",
-    title: "An experiment worth sharing",
-    category: "EXPERIMENTS",
-    description:
-      "A home for the prototypes, research, and side projects that show how you think and what you are learning now.",
+    title: "Aryabytes Archive",
+    category: "WEB · COMMUNITY",
+    period: "NOV 2025 — NOW",
+    description: "Built and maintain the public digital archive documenting Aryabytes club projects and activity history.",
+    imageUrl: "/projects/aryabytes-archive.svg",
+    demoUrl: "https://aryabytes.website.kuwars.tech",
+    repoUrl: "",
     className: "project-art project-art--signal",
     mark: "03",
+  },
+  {
+    number: "04",
+    title: "Abhilekh",
+    category: "CAMPUS · DIRECTORY",
+    period: "MAR 2026",
+    description: "Created a campus directory and record-keeping platform for student and club information.",
+    imageUrl: "/projects/abhilekh.svg",
+    demoUrl: "",
+    repoUrl: "",
+    className: "project-art project-art--orbit",
+    mark: "04",
+  },
+  {
+    number: "05",
+    title: "Bank Ledger System",
+    category: "C++ · OBJECT-ORIENTED DESIGN",
+    period: "WINTER 2025",
+    description: "Built a C++ ledger with user authentication and transaction tracking using object-oriented design and a planned database schema.",
+    imageUrl: "/projects/bank-ledger.svg",
+    demoUrl: "",
+    repoUrl: "",
+    className: "project-art project-art--grid",
+    mark: "05",
   },
 ];
 
 const skills = [
-  "Artificial intelligence",
-  "Machine learning",
   "Python",
-  "TypeScript",
+  "JavaScript",
+  "Java",
+  "C++",
   "React",
-  "Next.js",
-  "UI engineering",
-  "Problem solving",
+  "Node.js",
+  "Express",
+  "FastAPI",
+  "MongoDB",
+  "SQLite",
+  "REST APIs",
+  "Semantic search",
+  "Docker",
+  "Pytest",
+  "Linux",
+  "Data structures & algorithms",
+  "Object-oriented programming",
+  "Git & GitHub",
 ];
 
 function ArrowIcon({ diagonal = false }: { diagonal?: boolean }) {
@@ -54,50 +99,12 @@ function ArrowIcon({ diagonal = false }: { diagonal?: boolean }) {
 export default function Home() {
   return (
     <main>
-      <header className="site-header shell">
-        <a className="wordmark" href="#home" aria-label="Kuwar — home">
-          K<span>.</span>
-        </a>
-        <nav className="main-nav" aria-label="Main navigation">
-          <a href="#about">About</a>
-          <a href="#work">Selected work</a>
-          <a href="#journey">Journey</a>
-        </nav>
-        <a className="header-contact" href="#contact">
-          Let&apos;s talk <ArrowIcon diagonal />
-        </a>
-      </header>
-
-      <section className="hero shell" id="home" aria-labelledby="hero-title">
-        <div className="hero-copy">
-          <div className="eyebrow"><span className="status-dot" /> ENGINEERING STUDENT · AI DEVELOPER</div>
-          <h1 id="hero-title">Curious by nature.<br /><span>Building what&apos;s next.</span></h1>
-          <p className="hero-intro">
-            I&apos;m Kuwar Vishwajeet Singh — an engineering student exploring the space between intelligent systems and thoughtful software.
-          </p>
-          <div className="hero-actions">
-            <a className="button button-primary" href="#work">Explore my work <ArrowIcon /></a>
-            <a className="text-link" href="#about">A little about me <span>↓</span></a>
-          </div>
-        </div>
-        <div className="hero-visual" aria-label="Abstract orbital illustration" role="img">
-          <div className="visual-grain" />
-          <div className="orbit orbit-one" />
-          <div className="orbit orbit-two" />
-          <div className="orbit orbit-three" />
-          <div className="core"><span>K</span></div>
-          <span className="visual-coordinate coordinate-top">CURIOUS BY DESIGN<br />BUILT TO EXPLORE</span>
-          <span className="visual-coordinate coordinate-bottom">IDEAS IN ORBIT<br />BUILDING IN PROGRESS</span>
-          <span className="orbit-point" />
-        </div>
-        <div className="hero-footnote"><span>ENGINEERING × AI</span><span>SCROLL TO EXPLORE <span className="scroll-line" /></span></div>
-      </section>
-
+      <InteractiveHero />
       <section className="intro-strip" aria-label="Introduction">
         <div className="shell intro-strip-inner">
           <span className="strip-label">THE SHORT VERSION</span>
-          <p>Learning deeply. <span>Thinking in systems.</span> Making technology feel a little more human.</p>
-          <span className="strip-index">EST. 20<span>—</span></span>
+          <p>Computer science and data science. <span>Full-stack products.</span> AI that solves real workflow problems.</p>
+          <span className="strip-index">SIH <span>2026 FINALIST</span></span>
         </div>
       </section>
 
@@ -107,8 +114,8 @@ export default function Home() {
           <h2>More than code.<br /><span>A way of thinking.</span></h2>
         </div>
         <div className="about-content">
-          <p className="about-lead">I like the moment a complex idea starts to make sense — and the even better moment when it becomes something people can use.</p>
-          <p className="body-copy">I&apos;m currently studying engineering and building my foundation in AI, software development, and product thinking. This is where I&apos;ll share the projects, questions, and small discoveries that shape my journey.</p>
+          <p className="about-lead">I&apos;m a second-year B.Tech Computer Science student at Galgotias College of Engineering and Technology and a BS Data Science student at IIT Madras.</p>
+          <p className="body-copy">I build full-stack products and AI-backed tools, from a semantic job-search API to a food-supply platform. After a full-stack internship at Uptoskills, I continue to lead club operations and maintain tools used by student communities.</p>
           <div className="skill-block">
             <span className="micro-label">CURRENT TOOLKIT</span>
             <div className="skill-list">{skills.map((skill) => <span className="skill-chip" key={skill}>{skill}</span>)}</div>
@@ -123,20 +130,29 @@ export default function Home() {
               <span className="section-index">02 / SELECTED WORK</span>
               <h2>Ideas, in <span>practice.</span></h2>
             </div>
-            <p>Three spaces for the work I&apos;m proud of<br />and the experiments that got me there.</p>
+            <p>Products, experiments, and team projects built across web, AI, and data.</p>
           </div>
           <div className="project-grid">
             {projects.map((project) => (
               <article className="project-card" key={project.number}>
-                <div className={project.className} aria-hidden="true"><span>{project.mark}</span><i /></div>
-                <div className="project-meta"><span>{project.category}</span><span>{project.number} / 03</span></div>
+                <div
+                  className={`${project.className}${project.imageUrl ? " project-art--image" : ""}`}
+                  aria-hidden="true"
+                  style={project.imageUrl ? { backgroundImage: `url(${project.imageUrl})`, backgroundSize: "cover", backgroundPosition: "center" } : undefined}
+                >{project.imageUrl ? null : <><span>{project.mark}</span><i /></>}</div>
+                <div className="project-meta"><span>{project.category}</span><span>{project.period}</span></div>
                 <h3>{project.title}</h3>
                 <p>{project.description}</p>
-                <a className="project-link" href="#contact" aria-label={`Ask me about ${project.title}`}>Project details <ArrowIcon diagonal /></a>
+                {(project.demoUrl || project.repoUrl) && (
+                  <div className="project-links">
+                    {project.demoUrl && <a className="project-link" href={project.demoUrl} target="_blank" rel="noreferrer">Live project <ArrowIcon diagonal /></a>}
+                    {project.repoUrl && <a className="project-link project-link-secondary" href={project.repoUrl} target="_blank" rel="noreferrer">Source code <ArrowIcon diagonal /></a>}
+                  </div>
+                )}
               </article>
             ))}
           </div>
-          <p className="placeholder-note">Project cards are starter copy — replace them with your real work, links, and outcomes.</p>
+          <p className="placeholder-note">Project-specific cover illustrations are included. Replace them with screenshots by swapping each project&apos;s <code>imageUrl</code> in the projects list.</p>
         </div>
       </section>
 
@@ -144,36 +160,22 @@ export default function Home() {
         <div className="journey-title">
           <span className="section-index">03 / THE JOURNEY</span>
           <h2>Always a work<br /><span>in progress.</span></h2>
-          <p>The best part of the path is staying curious about where it leads.</p>
+          <p>Explore my academics, projects, and experience in two rows, from newest to oldest.</p>
         </div>
-        <div className="timeline">
-          <article className="timeline-item">
-            <span className="timeline-year">NOW</span><span className="timeline-dot" />
-            <div><h3>Engineering student</h3><p>Add your institution, degree, and current year of study here.</p><span className="timeline-tag">EDUCATION · CURRENT</span></div>
-          </article>
-          <article className="timeline-item">
-            <span className="timeline-year">202_</span><span className="timeline-dot" />
-            <div><h3>Exploring AI & software</h3><p>Document a milestone, internship, team project, or learning experience here.</p><span className="timeline-tag">LEARNING · BUILDING</span></div>
-          </article>
-          <p className="placeholder-note timeline-note">Timeline details are placeholders; update them with your real education and experience.</p>
-        </div>
+        <JourneyTimeline />
       </section>
 
       <section className="contact-section" id="contact">
         <div className="shell contact-inner">
-          <span className="section-index">04 / YOUR NEXT IDEA</span>
-          <h2>Good things start<br />with a <span>conversation.</span></h2>
-          <p>Have an interesting problem, a project in mind, or just want to connect? I&apos;d like to hear about it.</p>
-          <a className="button button-primary contact-button" href="mailto:hello@example.com">Get in touch <ArrowIcon diagonal /></a>
-          <span className="contact-placeholder">Replace hello@example.com with your email address.</span>
+          <span className="section-index">04 / CATCH UP</span>
+          <p className="contact-kicker">A good idea can start anywhere.</p>
+          <h2>Have a thought?<br /><span>Let&apos;s catch up.</span></h2>
+          <p>Share a project, ask a question, or just say hello. I&apos;m always happy to meet curious people and hear what they&apos;re building.</p>
+          <a className="button button-primary contact-button" href="mailto:kuwarvishwajeetsingh@gmail.com">Start a conversation <ArrowIcon diagonal /></a>
         </div>
       </section>
 
-      <footer className="site-footer shell">
-        <a className="wordmark" href="#home" aria-label="Back to top">K<span>.</span></a>
-        <p>Designed with curiosity.<br /><span>Built one idea at a time.</span></p>
-        <span className="copyright">© {new Date().getFullYear()} KUWAR VISHWAJEET SINGH</span>
-      </footer>
+      <footer className="site-footer"><p className="minimal-footer shell">Kuwar Vishwajeet Singh</p></footer>
     </main>
   );
 }

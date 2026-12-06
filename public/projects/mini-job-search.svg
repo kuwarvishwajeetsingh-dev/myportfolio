@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <rect width="800" height="480" rx="24" fill="#E8D9D8"/>
+  <circle cx="694" cy="92" r="165" fill="#D8BCC1" opacity=".55"/>
+  <rect x="76" y="48" width="648" height="384" rx="18" fill="#FFFCFA" stroke="#D8C9C8"/>
+  <path d="M94 48h612a18 18 0 0 1 18 18v29H76V66a18 18 0 0 1 18-18Z" fill="#49313D"/>
+  <circle cx="101" cy="72" r="5" fill="#E9A8B8"/><circle cx="119" cy="72" r="5" fill="#D7C29C"/><circle cx="137" cy="72" r="5" fill="#A8B69A"/>
+  <text x="104" y="129" fill="#49313D" font-family="Arial,sans-serif" font-size="21" font-weight="700">Find your next role</text>
+  <rect x="104" y="148" width="592" height="46" rx="10" fill="#F5EFEC" stroke="#E3D7D4"/>
+  <circle cx="125" cy="170" r="7" stroke="#9A6474" stroke-width="2"/><path d="m130 175 6 6" stroke="#9A6474" stroke-width="2" stroke-linecap="round"/>
+  <text x="148" y="175" fill="#76676E" font-family="Arial,sans-serif" font-size="13">python developer, data engineer...</text>
+  <rect x="618" y="155" width="66" height="32" rx="7" fill="#A64E69"/><text x="633" y="175" fill="#FFF8F6" font-family="Arial,sans-serif" font-size="11" font-weight="700">Search</text>
+  <text x="105" y="222" fill="#856B75" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">TOP SEMANTIC MATCHES</text>
+  <rect x="104" y="236" width="592" height="52" rx="9" fill="#FFF" stroke="#E8DEDB"/>
+  <circle cx="126" cy="262" r="12" fill="#EFE0E2"/><path d="M121 266v-8l5-3 5 3v8m-7 0v-5h4v5" stroke="#9A6474" stroke-width="1.5"/>
+  <text x="150" y="258" fill="#49313D" font-family="Arial,sans-serif" font-size="12" font-weight="700">Junior Python Developer</text><text x="150" y="275" fill="#84767B" font-family="Arial,sans-serif" font-size="10">Product team · Remote</text>
+  <rect x="604" y="251" width="70" height="22" rx="11" fill="#E9F0E5"/><text x="618" y="266" fill="#5E765A" font-family="Arial,sans-serif" font-size="10" font-weight="700">94% match</text>
+  <rect x="104" y="298" width="592" height="52" rx="9" fill="#FFF" stroke="#E8DEDB"/>
+  <circle cx="126" cy="324" r="12" fill="#E9E7F0"/><path d="M120 328h12m-10-8h8m-8 4h8" stroke="#78658D" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="150" y="320" fill="#49313D" font-family="Arial,sans-serif" font-size="12" font-weight="700">Data Analyst Intern</text><text x="150" y="337" fill="#84767B" font-family="Arial,sans-serif" font-size="10">Research group · New Delhi</text>
+  <rect x="604" y="313" width="70" height="22" rx="11" fill="#F4EBDD"/><text x="618" y="328" fill="#92754A" font-family="Arial,sans-serif" font-size="10" font-weight="700">87% match</text>
+  <text x="105" y="383" fill="#A64E69" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">FASTAPI · EMBEDDINGS · COSINE SIMILARITY</text>
+</svg>

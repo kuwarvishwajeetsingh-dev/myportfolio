@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <rect width="800" height="480" rx="24" fill="#E8DEDA"/>
+  <circle cx="687" cy="416" r="170" fill="#D4C1C3" opacity=".5"/>
+  <rect x="64" y="42" width="672" height="396" rx="18" fill="#FFFCF9" stroke="#D9CFCC"/>
+  <rect x="64" y="42" width="672" height="60" rx="18" fill="#45323C"/><path d="M64 82h672v20H64z" fill="#45323C"/>
+  <rect x="91" y="57" width="31" height="31" rx="9" fill="#DDB7A3"/><path d="M99 65h15v15H99zM102 69h9m-9 4h9m-9 4h6" stroke="#45323C" stroke-width="1.5"/>
+  <text x="136" y="78" fill="#FFF9F6" font-family="Arial,sans-serif" font-size="15" font-weight="700">Ledger</text>
+  <text x="580" y="77" fill="#D9C9D0" font-family="Arial,sans-serif" font-size="10">ACCOUNT · 0048</text>
+  <text x="98" y="139" fill="#8B7C81" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.1">AVAILABLE BALANCE</text>
+  <text x="98" y="178" fill="#45323C" font-family="Georgia,serif" font-size="33" font-weight="700">₹ 24,850.00</text>
+  <rect x="578" y="128" width="126" height="38" rx="9" fill="#A64E69"/><text x="598" y="152" fill="#FFF9F6" font-family="Arial,sans-serif" font-size="11" font-weight="700">+ New entry</text>
+  <text x="99" y="219" fill="#5E4B55" font-family="Arial,sans-serif" font-size="12" font-weight="700">Recent transactions</text>
+  <text x="99" y="247" fill="#94868A" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1">DESCRIPTION</text><text x="492" y="247" fill="#94868A" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1">DATE</text><text x="626" y="247" fill="#94868A" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1">AMOUNT</text>
+  <path d="M98 258h606" stroke="#E9E0DD"/>
+  <circle cx="114" cy="283" r="12" fill="#E7EFE5"/><path d="m109 283 4 4 7-8" stroke="#65805D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="138" y="280" fill="#51434A" font-family="Arial,sans-serif" font-size="11" font-weight="700">Monthly allowance</text><text x="138" y="295" fill="#9B8E91" font-family="Arial,sans-serif" font-size="9">Income</text><text x="492" y="287" fill="#7F7378" font-family="Arial,sans-serif" font-size="10">12 Nov 2025</text><text x="630" y="287" fill="#62805D" font-family="Arial,sans-serif" font-size="11" font-weight="700">+ ₹8,000</text>
+  <path d="M98 309h606" stroke="#F0E9E6"/>
+  <circle cx="114" cy="334" r="12" fill="#F3E5E4"/><path d="M110 334h8" stroke="#A35F6C" stroke-width="2" stroke-linecap="round"/><text x="138" y="331" fill="#51434A" font-family="Arial,sans-serif" font-size="11" font-weight="700">Course materials</text><text x="138" y="346" fill="#9B8E91" font-family="Arial,sans-serif" font-size="9">Education</text><text x="492" y="338" fill="#7F7378" font-family="Arial,sans-serif" font-size="10">10 Nov 2025</text><text x="630" y="338" fill="#A35F6C" font-family="Arial,sans-serif" font-size="11" font-weight="700">− ₹1,250</text>
+  <path d="M98 360h606" stroke="#F0E9E6"/>
+  <circle cx="114" cy="385" r="12" fill="#E7EFE5"/><path d="m109 385 4 4 7-8" stroke="#65805D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="138" y="382" fill="#51434A" font-family="Arial,sans-serif" font-size="11" font-weight="700">Project payment</text><text x="138" y="397" fill="#9B8E91" font-family="Arial,sans-serif" font-size="9">Income</text><text x="492" y="389" fill="#7F7378" font-family="Arial,sans-serif" font-size="10">08 Nov 2025</text><text x="630" y="389" fill="#62805D" font-family="Arial,sans-serif" font-size="11" font-weight="700">+ ₹3,500</text>
+</svg>
